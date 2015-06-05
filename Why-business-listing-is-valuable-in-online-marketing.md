@@ -3,7 +3,10 @@ Through online business listing, you can give details about your company, like, 
 ![](http://www.rankhigher.in/knowledge-hub/wp-content/uploads/2014/06/Google-Business-Listings.jpg)
 
 **Purpose of doing Business Listing**
+
 It makes your business online visible and searchable. Every business listing creates a chance to meet new potential customers. At the same time, many of the local business index share data with each other. The more listed you are, the better would be your visibility. Your site will be easily spotted and indexed by search engine and it will increase your chances of ranking well in local searches.
+
+![](http://siliconangle.com/files/2011/12/google-local-business-listing-locations.jpg)
 
 **A Look at Important Business Listing Attribute**
 1- You should analyse and understand the business and products 
