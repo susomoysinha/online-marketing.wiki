@@ -1,4 +1,4 @@
-Through online business listing, you can give details about your company, like, Company's name, Address, Contact no and other important details. There are lots of website on which people are allowed to [create company’s business](http://www.innovazioninteractive.com/blog/local-seo-strategy-laying-it-out-right/) listings profiles for free. You have already heard about, Bing Places, Yelp, Internet Yellow Pages, Google+ Local, Yahoo! Local, etc.
+Through online business listing, you can give details about your company, like, Company's name, Address, Contact no and other important details. There are lots of website on which people are allowed to [create company’s business listings profiles](http://www.innovazioninteractive.com/blog/local-seo-strategy-laying-it-out-right/)  for free. You have already heard about, Bing Places, Yelp, Internet Yellow Pages, Google+ Local, Yahoo! Local, etc.
 
 ![](http://www.rankhigher.in/knowledge-hub/wp-content/uploads/2014/06/Google-Business-Listings.jpg)
 
