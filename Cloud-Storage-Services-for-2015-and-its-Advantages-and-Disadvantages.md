@@ -32,7 +32,7 @@ A combination of public and private cloud storage is known as hybrid cloud stora
 
 **2. Bandwidth:** Cloud storage is helpful in saving the bandwidth of your internet connection. Instead of emailing files as an attachment, users can simply send a web link to the recipients. 
 
-**3. Accessibility: **The stored information, in cloud storage, is accessible from everywhere. All you need is just an internet connection. 
+**3. Accessibility:**The stored information, in cloud storage, is accessible from everywhere. All you need is just an internet connection. 
 
 **4. Disaster Recovery:**  Businesses recommend having emergency backup of their data for the unfavorable times. Cloud storage is one of the best options for emergency data backup idea, because, the data is stored at a remote location and can be accessed through an internet connection.
 
@@ -48,6 +48,6 @@ Though, the cloud service providers adopt the best security measures for prevent
 **3. Speed Issue**
 Internet speed is not so good in every corner of the world. If users have slow internet connection or downloading a really large document, it may take a huge amount of their time. Even after taking several measures to provide best high speed for data transfer, cloud storage companies are unable to resolve the speed issues.
 
-Cloud storage is new generation data storing service and more people and companies are adopting it over the traditional local data storage. Because of its hundreds of benefits, cloud storage has made a good impact in the market. You can choose different type of cloud storage according to your needs. 
+Cloud storage is new generation data storing service and more people and companies are adopting it over the traditional local data storage. Because of its hundreds of benefits,  has made a good impact in the market. You can choose  according to your needs. 
 If you are confused about what to chose and what not, do contact us for advice. 
 
