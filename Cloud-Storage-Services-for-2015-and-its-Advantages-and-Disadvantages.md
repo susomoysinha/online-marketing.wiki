@@ -21,7 +21,7 @@ Similar to personal cloud storage, the public [cloud storage](http://www.optimoa
 ![](http://www.webhosting.uk.com/blog/wp-content/uploads/2012/09/cloud-storage-1.jpg)
 
 **4. Hybrid Cloud Storage**
-A combination of public and private cloud storage is known as hybrid cloud storage (as you might have guessed!). In Hybrid, the critical data of enterprise is stored on private cloud in company’s data center while other data is stored and made accessible from a public cloud.
+A combination of public and private [cloud storage](http://www.optimoav.com/blog/alternative-ways-of-cloud-storage-services/?utm_source=google&utm_medium=cpc&utm_campaign=Cloud%20Storage%20Services%20for%202015%20and%20its%20Advantages%20and%20Disadvantages) is known as hybrid cloud storage (as you might have guessed!). In Hybrid, the critical data of enterprise is stored on private cloud in company’s data center while other data is stored and made accessible from a public cloud.
 
 ![](http://cdn2.hubspot.net/hub/321139/file-1320340180-png/images/pub-priv-hyb.png?t=1421344910397)
 
