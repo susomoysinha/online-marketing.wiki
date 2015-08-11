@@ -16,7 +16,7 @@ Personal cloud (also known as mobile cloud) offers online data storage space to 
 ![](http://www.infoz.com/wp-content/uploads/2015/07/Google%E2%80%99s-New-Cloud-Mantra1.jpg)
 
 **3. Public Cloud Storage**
-Similar to personal cloud storage, the public cloud storage service is fully managed by storage provider. The only difference is that instead of individuals, the customers of public storage provider are business enterprises. In other words, businesses let the storage providers manage their data on the provider’s cloud space in this type of storage. 
+Similar to personal cloud storage, the public [cloud storage](http://www.optimoav.com/blog/alternative-ways-of-cloud-storage-services/?utm_source=google&utm_medium=cpc&utm_campaign=Cloud%20Storage%20Services%20for%202015%20and%20its%20Advantages%20and%20Disadvantages) service is fully managed by storage provider. The only difference is that instead of individuals, the customers of public storage provider are business enterprises. In other words, businesses let the storage providers manage their data on the provider’s cloud space in this type of storage. 
 
 ![](http://www.webhosting.uk.com/blog/wp-content/uploads/2012/09/cloud-storage-1.jpg)
 
