@@ -28,7 +28,7 @@ A combination of public and private cloud storage is known as hybrid cloud stora
 **Advantages and Disadvantages of Cloud Storage Services**
 
 **Advantages of Cloud Storage**
-**1. Usability:** Almost all cloud storage services provide desktop folders for Mac’s and PC’s. So the users can drag and drop files and folders between their local storage and cloud storage extremely easily. 
+**1. Usability:** Almost all  provide desktop folders for Mac’s and PC’s. So the users can drag and drop files and folders between their local storage and cloud storage extremely easily. 
 
 **2. Bandwidth:** Cloud storage is helpful in saving the bandwidth of your internet connection. Instead of emailing files as an attachment, users can simply send a web link to the recipients. 
 
