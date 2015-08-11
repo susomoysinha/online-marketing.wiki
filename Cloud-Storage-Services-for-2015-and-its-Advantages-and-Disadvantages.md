@@ -7,7 +7,7 @@ In addition to the individual users, cloud storage has proved to be a boon for s
 **Four types of cloud storage are there:-**
 
 **1. Private Cloud Storage**
-In this model of cloud storage, the service provider and the enterprise are integrated in the enterprise's data center. A private infrastructure is setup in the enterprise's data center and the storage provider is assigned to manage the cloud resources as third party. The private cloud storage helps in maintaining the high security and potential performance of the cloud resource.
+In this model of , the service provider and the enterprise are integrated in the enterprise's data center. A private infrastructure is setup in the enterprise's data center and the storage provider is assigned to manage the cloud resources as third party. The private cloud storage helps in maintaining the high security and potential performance of the cloud resource.
 ![](http://www.opencloudmanifesto.org/wp-content/uploads/2015/04/cloud-storage.jpg)
 
 **2. Personal Cloud Storage**
