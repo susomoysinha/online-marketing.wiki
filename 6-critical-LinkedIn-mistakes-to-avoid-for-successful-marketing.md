@@ -21,5 +21,5 @@ As a rule, you can’t post negative content about your competitors. This affect
 6. **Not joining groups**
 LinkedIn groups are a major source of grabbing the attention of users. All the successful companies join the groups that are relevant to their business, enabling them to connect with the like-minded people and results into a huge number of followers. Not only joining groups is sufficient but actively participating into the activities is also important for more views and more loyal audience.
 
-LinkedIn is a  networking. For leveraging the best of it, it is important to avoid the common mistakes as stated above. Building a company page is not enough but marketers should give a little time to the LinkedIn profile for maximizing the output of their LinkedIn marketing strategy. 
+LinkedIn is a [great platform of business](http://www.innovazioninteractive.com/blog/how-to-use-linkedin-for-business/?utm_source=google&utm_medium=cpc&utm_campaign=6%20critical%20LinkedIn%20mistakes%20to%20avoid%20for%20successful%20marketing). For leveraging the best of it, it is important to avoid the common mistakes as stated above. Building a company page is not enough but marketers should give a little time to the LinkedIn profile for maximizing the output of their LinkedIn marketing strategy. 
 If you find this article helpful, please contact us.
