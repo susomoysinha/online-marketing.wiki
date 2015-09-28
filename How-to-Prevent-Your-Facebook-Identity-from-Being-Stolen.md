@@ -3,7 +3,7 @@ There always are possibilities of having your identity stolen on the internet. N
 ![](http://newsfirst.lk/sinhala/wp-content/uploads/2014/04/Fakebook-415x260.jpg)
 
 **1.	Beware of the links in emails and chat messages**
-Phishing is one of the most widely used methods of stealing a person’s identity. Once this is done, cyber-crooks can commit many more identity frauds, getting your personal information too. Majority of are made through sending fraudulent links on chat or email messages. In some cases, spoofing with identical login pages like Facebook has, is used. 
+Phishing is one of the most widely used methods of stealing a person’s identity. Once this is done, cyber-crooks can commit many more identity frauds, getting your personal information too. Majority of [phishing attempts on Facebook](https://www.ubertechsupport.com/blog/how-to-identify-if-you-are-being-tracked/?utm_source=google&utm_medium=cpc&utm_campaign=How%20to%20Prevent%20Your%20Facebook%20Identity%20from%20Being%20Stolen) are made through sending fraudulent links on chat or email messages. In some cases, spoofing with identical login pages like Facebook has, is used. 
 
 ![](http://1.bp.blogspot.com/-ZW9IWPIuiWk/UyrKfaJTujI/AAAAAAAAB48/UgZ4sg_1DNk/s1600/online-chatting-free-370x264.jpg)
 
