@@ -8,14 +8,15 @@ Automatic updating of Windows allows the operating system to detect an update fo
 No! Automatic update of Windows is absolutely free service from Microsoft. All you need to pay is at the time of purchase of new Windows operating system and at the end of month for using internet broadband. 
 
 **Types of updates, a computer may have**
+
 Software updates are categorized by Windows on the basis of their importance. And generally, there are three major categories of updates, as described below: 
 
-**	Important updates:**
+**  Important updates:**
 The critical updates related to computer security lie under this category. Often, the updates are about [system privacy and security](http://www.optimoav.com/blog/five-tips-to-secure-your-privacy/?utm_source=google&utm_medium=cpc&utm_content=Symptoms%20of%20your%20system%20being%20compromised&utm_campaign=All%2C%20You%20Need%20to%20Know%20about%20Windows%20Automatic%20Updates%20) maintenance. Some important updates are also about system improvement. 
 
-**	Recommended updates:** Updates of this category are helpful in maintaining the best computing speed and keeping a system and its software up-to-date. These updates include the recent and new software updates, released by manufacturer along with that about additional features.
+**    Recommended updates:** Updates of this category are helpful in maintaining the best computing speed and keeping a system and its software up-to-date. These updates include the recent and new software updates, released by manufacturer along with that about additional features.
 
-**	Optional updates:**
+**  Optional updates:**
 In this category, classified are the updates related to recent Microsoft trial programs and device driver updates. Now, this depends on the users if they want those updates or not. 
 
 **Checking for updates**
